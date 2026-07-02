@@ -1,7 +1,7 @@
 # Exam Score Prediction — Kaggle Playground
 
 **Supervised regression pipeline** to predict student exam scores from behavioural, demographic, and environmental features.  
-Kaggle Playground competition — 630k training samples, RMSE metric.
+Kaggle Playground competition 630k training samples, RMSE metric.
 
 
 
@@ -22,7 +22,7 @@ Kaggle Playground competition — 630k training samples, RMSE metric.
 | **Kaggle public score** | **8.72525** |
 | **Kaggle private score** | **8.75014** |
 
-Local validation and Kaggle scores are consistent — no overfitting.
+Local validation and Kaggle scores are consistent, no overfitting.
 
 ---
 
@@ -31,7 +31,7 @@ Local validation and Kaggle scores are consistent — no overfitting.
 - **Train:** 630,000 student observations (80/20 split → 504k train / 126k val)
 - **Test:** 270,000 observations for final submission
 - **Target:** `exam_score` (continuous, 0–100)
-- **Features:** 11 input variables — behavioural (`study_hours`, `class_attendance`), physiological (`sleep_hours`, `sleep_quality`), environmental (`facility_rating`, `internet_access`), and demographic (`age`, `gender`, `course`, `study_method`, `exam_difficulty`)
+- **Features:** 11 input variables, behavioural (`study_hours`, `class_attendance`), physiological (`sleep_hours`, `sleep_quality`), environmental (`facility_rating`, `internet_access`), and demographic (`age`, `gender`, `course`, `study_method`, `exam_difficulty`)
 
 ---
 
@@ -39,7 +39,7 @@ Local validation and Kaggle scores are consistent — no overfitting.
 
 ### 1. Exploratory Data Analysis
 - Pearson correlations reveal `study_hours` (r=0.76) and `class_attendance` (r=0.36) as the dominant predictors
-- Low multicollinearity across features — all variables retained
+- Low multicollinearity across features so all variables retained
 - Ordinal variables (`sleep_quality`, `facility_rating`) show clear monotone progression with target; nominal variables (`gender`, `course`) show near-zero discriminative power in raw form
 
 ### 2. Preprocessing
