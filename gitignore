@@ -1,0 +1,13 @@
+# Données Kaggle — à télécharger via l'API Kaggle
+train.csv
+test.csv
+submission.csv
+
+# Outputs notebook
+*.html
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
